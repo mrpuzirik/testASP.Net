@@ -1,0 +1,32 @@
+﻿@using IS_31_Andrii_Shevchuk_Coursework1.ViewModels
+@using IS_31_Andrii_Shevchuk_Coursework1.Models
+@model AdminViewModel
+
+@{
+    ViewData["Title"] = "Редагування зупинок для потяга @model.SelectedTrain";
+}
+<h2>Редагування зупинок для потяга @Model.SelectedTrain</h2>
+<form method="post" asp-action="DeleteStopStation">
+    <label for="trains">Оберіть зупинку, яку видалити</label>
+    <select name="SelectedStopStation" id="StopStation">
+        @{
+            foreach (var tr in Model.curettrain.Station)
+            {
+                <option value="@tr.Name">@tr.Name</option>
+            }
+        }
+    </select>
+    <input type="hidden" name="SelectedTrain" value="@Model.SelectedTrain" />
+    <input type="submit" value="Видалити зупинку">
+</form>
+
+<form method="post" asp-action="AddNewStopStation">
+    <label for="trains">Введіть назву нової зупинки</label>
+    <input type="text" id="trainName" name="SelectedStopStation" class="form-control" required />
+    <label for="trains">Введіть час прибуття</label>
+    <input type="text" id="trainName" name="arivaltime" class="form-control" required />
+    <label for="trains">Введіть час відправки</label>
+    <input type="text" id="trainName" name="departuredate" class="form-control" required />
+    <input type="hidden" name="SelectedTrain" value="@Model.SelectedTrain" />
+    <input type="submit" value="Додати">
+</form>

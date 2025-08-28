@@ -1,0 +1,33 @@
+﻿@using IS_31_Andrii_Shevchuk_Coursework1.Models
+@model IEnumerable<Train>
+
+@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Найпопулярніші рейси</h1>
+    <table>
+        <tr>
+            <th>Train Name</th>
+            <th>Departure Station Name</th>
+            <th>Departure Time</th>
+            <th>Arrival Station Name</th>
+            <th>Arrival Time</th>
+        </tr>
+        @foreach (var train in Model)
+        {
+            if(@train.IsFavourite){
+            <tr>
+                <td>@train.Name</td>
+                <td>@train.Station.First().Name</td>
+                <td>@train.Station.First().DepartureTime</td>
+                <td>@train.Station.Last().Name</td>
+                <td>@train.Station.Last().ArrivaleTime</td>
+            </tr>
+            }
+
+        }
+    </table>
+</div>
+

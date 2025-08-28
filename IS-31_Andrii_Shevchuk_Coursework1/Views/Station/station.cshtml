@@ -1,0 +1,56 @@
+﻿@using IS_31_Andrii_Shevchuk_Coursework1.ViewModels 
+@using IS_31_Andrii_Shevchuk_Coursework1.Models
+@model StationViewModel
+
+@{
+    ViewData["Title"] = "Розклад потягів на станції";
+}
+
+<h1>Розклад руху потягів</h1>
+<form method="post" asp-action="curstation">
+    <label for="stations">Оберіть станцію:</label>
+    <select name="SelectedStation" id="stations">
+        @{
+            foreach (var st in Model.AllStations)
+            {
+                <option value="@st.Name">@st.Name</option>
+            }
+        }
+    </select>
+    <input type="submit" value="Показати розклад">
+</form>
+
+<div id="schedule">
+    @{
+        <h2>Розклад для станції @Model.SelectedStation</h2>
+        @if (Model.CurrentStation.Train.Count == 0)
+        {
+            <p> На цій станції не зупиняється жодний з потягів</p>
+        }
+        @if (Model.CurrentStation.Train.Count != 0){
+        <table>
+            <tr>
+                <th>Train Name</th>
+                <th>Departure Time</th>
+                <th>Arrival Time</th>
+            </tr>
+            @foreach (var train in Model.CurrentStation.Train)
+            {
+                <tr>
+                    <td>@train.Name</td>
+                    @foreach (var stopstation in train.Station)
+                    {
+                        if (stopstation.Name == @Model.SelectedStation)
+                        {
+                            <td>@stopstation.ArrivaleTime</td>
+                            <td>@stopstation.DepartureTime</td>
+                        }
+                    }
+                </tr>
+            }
+        </table>
+        }
+    }
+</div>
+
+

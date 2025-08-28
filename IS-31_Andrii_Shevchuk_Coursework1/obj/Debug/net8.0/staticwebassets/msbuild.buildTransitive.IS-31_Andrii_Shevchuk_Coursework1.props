@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\buildMultiTargeting\IS-31_Andrii_Shevchuk_Coursework1.props" />
+</Project>

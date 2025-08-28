@@ -1,0 +1,534 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|c:\\kpi\\2sem\\is-31_andrii_shevchuk_coursework1\\is-31_andrii_shevchuk_coursework1\\mocks\\mockadmins.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|solutionrelative:is-31_andrii_shevchuk_coursework1\\mocks\\mockadmins.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|c:\\kpi\\2sem\\is-31_andrii_shevchuk_coursework1\\is-31_andrii_shevchuk_coursework1\\viewmodels\\trainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|solutionrelative:is-31_andrii_shevchuk_coursework1\\viewmodels\\trainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|c:\\kpi\\2sem\\is-31_andrii_shevchuk_coursework1\\is-31_andrii_shevchuk_coursework1\\viewmodels\\trainfromtoviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|solutionrelative:is-31_andrii_shevchuk_coursework1\\viewmodels\\trainfromtoviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|c:\\kpi\\2sem\\is-31_andrii_shevchuk_coursework1\\is-31_andrii_shevchuk_coursework1\\viewmodels\\stationviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|solutionrelative:is-31_andrii_shevchuk_coursework1\\viewmodels\\stationviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|c:\\kpi\\2sem\\is-31_andrii_shevchuk_coursework1\\is-31_andrii_shevchuk_coursework1\\viewmodels\\adminviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|solutionrelative:is-31_andrii_shevchuk_coursework1\\viewmodels\\adminviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|c:\\kpi\\2sem\\is-31_andrii_shevchuk_coursework1\\is-31_andrii_shevchuk_coursework1\\controllers\\trainfromtocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|solutionrelative:is-31_andrii_shevchuk_coursework1\\controllers\\trainfromtocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|c:\\kpi\\2sem\\is-31_andrii_shevchuk_coursework1\\is-31_andrii_shevchuk_coursework1\\controllers\\traincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|solutionrelative:is-31_andrii_shevchuk_coursework1\\controllers\\traincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|c:\\kpi\\2sem\\is-31_andrii_shevchuk_coursework1\\is-31_andrii_shevchuk_coursework1\\controllers\\stationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|solutionrelative:is-31_andrii_shevchuk_coursework1\\controllers\\stationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|c:\\kpi\\2sem\\is-31_andrii_shevchuk_coursework1\\is-31_andrii_shevchuk_coursework1\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|solutionrelative:is-31_andrii_shevchuk_coursework1\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|c:\\kpi\\2sem\\is-31_andrii_shevchuk_coursework1\\is-31_andrii_shevchuk_coursework1\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|solutionrelative:is-31_andrii_shevchuk_coursework1\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|c:\\kpi\\2sem\\is-31_andrii_shevchuk_coursework1\\is-31_andrii_shevchuk_coursework1\\mocks\\mocktrains.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|solutionrelative:is-31_andrii_shevchuk_coursework1\\mocks\\mocktrains.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|c:\\kpi\\2sem\\is-31_andrii_shevchuk_coursework1\\is-31_andrii_shevchuk_coursework1\\mocks\\mockstation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|solutionrelative:is-31_andrii_shevchuk_coursework1\\mocks\\mockstation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|c:\\kpi\\2sem\\is-31_andrii_shevchuk_coursework1\\is-31_andrii_shevchuk_coursework1\\interfaces\\itrain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|solutionrelative:is-31_andrii_shevchuk_coursework1\\interfaces\\itrain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|c:\\kpi\\2sem\\is-31_andrii_shevchuk_coursework1\\is-31_andrii_shevchuk_coursework1\\interfaces\\iallstation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|solutionrelative:is-31_andrii_shevchuk_coursework1\\interfaces\\iallstation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|c:\\kpi\\2sem\\is-31_andrii_shevchuk_coursework1\\is-31_andrii_shevchuk_coursework1\\interfaces\\iadmins.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|solutionrelative:is-31_andrii_shevchuk_coursework1\\interfaces\\iadmins.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|c:\\kpi\\2sem\\is-31_andrii_shevchuk_coursework1\\is-31_andrii_shevchuk_coursework1\\models\\train.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|solutionrelative:is-31_andrii_shevchuk_coursework1\\models\\train.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|c:\\kpi\\2sem\\is-31_andrii_shevchuk_coursework1\\is-31_andrii_shevchuk_coursework1\\models\\stationstop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|solutionrelative:is-31_andrii_shevchuk_coursework1\\models\\stationstop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|c:\\kpi\\2sem\\is-31_andrii_shevchuk_coursework1\\is-31_andrii_shevchuk_coursework1\\models\\station.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|solutionrelative:is-31_andrii_shevchuk_coursework1\\models\\station.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|c:\\kpi\\2sem\\is-31_andrii_shevchuk_coursework1\\is-31_andrii_shevchuk_coursework1\\models\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|solutionrelative:is-31_andrii_shevchuk_coursework1\\models\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|c:\\kpi\\2sem\\is-31_andrii_shevchuk_coursework1\\is-31_andrii_shevchuk_coursework1\\views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|solutionrelative:is-31_andrii_shevchuk_coursework1\\views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|c:\\kpi\\2sem\\is-31_andrii_shevchuk_coursework1\\is-31_andrii_shevchuk_coursework1\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|solutionrelative:is-31_andrii_shevchuk_coursework1\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|c:\\kpi\\2sem\\is-31_andrii_shevchuk_coursework1\\is-31_andrii_shevchuk_coursework1\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|solutionrelative:is-31_andrii_shevchuk_coursework1\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|c:\\kpi\\2sem\\is-31_andrii_shevchuk_coursework1\\is-31_andrii_shevchuk_coursework1\\views\\trainfromto\\trainfromto.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|solutionrelative:is-31_andrii_shevchuk_coursework1\\views\\trainfromto\\trainfromto.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|c:\\kpi\\2sem\\is-31_andrii_shevchuk_coursework1\\is-31_andrii_shevchuk_coursework1\\views\\station\\station.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|solutionrelative:is-31_andrii_shevchuk_coursework1\\views\\station\\station.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|c:\\kpi\\2sem\\is-31_andrii_shevchuk_coursework1\\is-31_andrii_shevchuk_coursework1\\views\\train\\train.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|solutionrelative:is-31_andrii_shevchuk_coursework1\\views\\train\\train.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|c:\\kpi\\2sem\\is-31_andrii_shevchuk_coursework1\\is-31_andrii_shevchuk_coursework1\\views\\admin\\editstopstation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|solutionrelative:is-31_andrii_shevchuk_coursework1\\views\\admin\\editstopstation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|c:\\kpi\\2sem\\is-31_andrii_shevchuk_coursework1\\is-31_andrii_shevchuk_coursework1\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|solutionrelative:is-31_andrii_shevchuk_coursework1\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|c:\\kpi\\2sem\\is-31_andrii_shevchuk_coursework1\\is-31_andrii_shevchuk_coursework1\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|solutionrelative:is-31_andrii_shevchuk_coursework1\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|c:\\kpi\\2sem\\is-31_andrii_shevchuk_coursework1\\is-31_andrii_shevchuk_coursework1\\views\\admin\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|solutionrelative:is-31_andrii_shevchuk_coursework1\\views\\admin\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|c:\\kpi\\2sem\\is-31_andrii_shevchuk_coursework1\\is-31_andrii_shevchuk_coursework1\\views\\admin\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|solutionrelative:is-31_andrii_shevchuk_coursework1\\views\\admin\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|c:\\kpi\\2sem\\is-31_andrii_shevchuk_coursework1\\is-31_andrii_shevchuk_coursework1\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|solutionrelative:is-31_andrii_shevchuk_coursework1\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|c:\\kpi\\2sem\\is-31_andrii_shevchuk_coursework1\\is-31_andrii_shevchuk_coursework1\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{07DF0096-D1B3-4D3B-9DBD-7E112239EE21}|IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1.csproj|solutionrelative:is-31_andrii_shevchuk_coursework1\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "_Layout.cshtml.css",
+              "DocumentMoniker": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeDocumentMoniker": "IS-31_Andrii_Shevchuk_Coursework1\\Views\\Shared\\_Layout.cshtml.css",
+              "ToolTip": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeToolTip": "IS-31_Andrii_Shevchuk_Coursework1\\Views\\Shared\\_Layout.cshtml.css",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2024-05-24T20:48:01.317Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TrainFromToController.cs",
+              "DocumentMoniker": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\Controllers\\TrainFromToController.cs",
+              "RelativeDocumentMoniker": "IS-31_Andrii_Shevchuk_Coursework1\\Controllers\\TrainFromToController.cs",
+              "ToolTip": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\Controllers\\TrainFromToController.cs",
+              "RelativeToolTip": "IS-31_Andrii_Shevchuk_Coursework1\\Controllers\\TrainFromToController.cs",
+              "ViewState": "AQIAAEAAAAAAAAAAAAAwwFgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-23T10:08:31.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "trainFromTo.cshtml",
+              "DocumentMoniker": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\Views\\TrainFromTo\\trainFromTo.cshtml",
+              "RelativeDocumentMoniker": "IS-31_Andrii_Shevchuk_Coursework1\\Views\\TrainFromTo\\trainFromTo.cshtml",
+              "ToolTip": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\Views\\TrainFromTo\\trainFromTo.cshtml",
+              "RelativeToolTip": "IS-31_Andrii_Shevchuk_Coursework1\\Views\\TrainFromTo\\trainFromTo.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACcAAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-05-23T09:59:11.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TrainFromToViewModel.cs",
+              "DocumentMoniker": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\ViewModels\\TrainFromToViewModel.cs",
+              "RelativeDocumentMoniker": "IS-31_Andrii_Shevchuk_Coursework1\\ViewModels\\TrainFromToViewModel.cs",
+              "ToolTip": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\ViewModels\\TrainFromToViewModel.cs",
+              "RelativeToolTip": "IS-31_Andrii_Shevchuk_Coursework1\\ViewModels\\TrainFromToViewModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-23T10:02:13.639Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "IS-31_Andrii_Shevchuk_Coursework1\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "IS-31_Andrii_Shevchuk_Coursework1\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-05-21T10:31:03.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "EditStopStation.cshtml",
+              "DocumentMoniker": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\Views\\Admin\\EditStopStation.cshtml",
+              "RelativeDocumentMoniker": "IS-31_Andrii_Shevchuk_Coursework1\\Views\\Admin\\EditStopStation.cshtml",
+              "ToolTip": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\Views\\Admin\\EditStopStation.cshtml",
+              "RelativeToolTip": "IS-31_Andrii_Shevchuk_Coursework1\\Views\\Admin\\EditStopStation.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB0AAABNAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-05-20T21:57:14.44Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AdminViewModel.cs",
+              "DocumentMoniker": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\ViewModels\\AdminViewModel.cs",
+              "RelativeDocumentMoniker": "IS-31_Andrii_Shevchuk_Coursework1\\ViewModels\\AdminViewModel.cs",
+              "ToolTip": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\ViewModels\\AdminViewModel.cs",
+              "RelativeToolTip": "IS-31_Andrii_Shevchuk_Coursework1\\ViewModels\\AdminViewModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-20T19:43:32.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "IS-31_Andrii_Shevchuk_Coursework1\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "IS-31_Andrii_Shevchuk_Coursework1\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAAAB8AAACeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-05-20T19:16:31.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\Views\\Admin\\Edit.cshtml",
+              "RelativeDocumentMoniker": "IS-31_Andrii_Shevchuk_Coursework1\\Views\\Admin\\Edit.cshtml",
+              "ToolTip": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\Views\\Admin\\Edit.cshtml",
+              "RelativeToolTip": "IS-31_Andrii_Shevchuk_Coursework1\\Views\\Admin\\Edit.cshtml",
+              "ViewState": "AQIAACcAAAAAAAAAAAAAACUAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-05-20T19:15:36.453Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "IS-31_Andrii_Shevchuk_Coursework1\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "IS-31_Andrii_Shevchuk_Coursework1\\Controllers\\AdminController.cs",
+              "ViewState": "AQIAAHYAAAAAAAAAAAAwwI4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-20T19:12:13.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\Views\\Admin\\Login.cshtml",
+              "RelativeDocumentMoniker": "IS-31_Andrii_Shevchuk_Coursework1\\Views\\Admin\\Login.cshtml",
+              "ToolTip": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\Views\\Admin\\Login.cshtml",
+              "RelativeToolTip": "IS-31_Andrii_Shevchuk_Coursework1\\Views\\Admin\\Login.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-05-20T19:08:12.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IAdmins.cs",
+              "DocumentMoniker": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\interfaces\\IAdmins.cs",
+              "RelativeDocumentMoniker": "IS-31_Andrii_Shevchuk_Coursework1\\interfaces\\IAdmins.cs",
+              "ToolTip": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\interfaces\\IAdmins.cs",
+              "RelativeToolTip": "IS-31_Andrii_Shevchuk_Coursework1\\interfaces\\IAdmins.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-20T18:35:31.029Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MockAdmins.cs",
+              "DocumentMoniker": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\Mocks\\MockAdmins.cs",
+              "RelativeDocumentMoniker": "IS-31_Andrii_Shevchuk_Coursework1\\Mocks\\MockAdmins.cs",
+              "ToolTip": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\Mocks\\MockAdmins.cs",
+              "RelativeToolTip": "IS-31_Andrii_Shevchuk_Coursework1\\Mocks\\MockAdmins.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-20T18:35:10.844Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "IS-31_Andrii_Shevchuk_Coursework1\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "IS-31_Andrii_Shevchuk_Coursework1\\Models\\ErrorViewModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-20T18:12:07.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Admin.cs",
+              "DocumentMoniker": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\Models\\Admin.cs",
+              "RelativeDocumentMoniker": "IS-31_Andrii_Shevchuk_Coursework1\\Models\\Admin.cs",
+              "ToolTip": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\Models\\Admin.cs",
+              "RelativeToolTip": "IS-31_Andrii_Shevchuk_Coursework1\\Models\\Admin.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-20T18:07:24.535Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TrainController.cs",
+              "DocumentMoniker": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\Controllers\\TrainController.cs",
+              "RelativeDocumentMoniker": "IS-31_Andrii_Shevchuk_Coursework1\\Controllers\\TrainController.cs",
+              "ToolTip": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\Controllers\\TrainController.cs",
+              "RelativeToolTip": "IS-31_Andrii_Shevchuk_Coursework1\\Controllers\\TrainController.cs",
+              "ViewState": "AQIAABMAAAAAAAAAAAAwwCsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-14T13:39:52.736Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "station.cshtml",
+              "DocumentMoniker": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\Views\\Station\\station.cshtml",
+              "RelativeDocumentMoniker": "IS-31_Andrii_Shevchuk_Coursework1\\Views\\Station\\station.cshtml",
+              "ToolTip": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\Views\\Station\\station.cshtml",
+              "RelativeToolTip": "IS-31_Andrii_Shevchuk_Coursework1\\Views\\Station\\station.cshtml",
+              "ViewState": "AQIAABQAAAAAAAAAAAAiwCQAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-05-16T08:24:44.572Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "IS-31_Andrii_Shevchuk_Coursework1\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "IS-31_Andrii_Shevchuk_Coursework1\\Controllers\\HomeController.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAAAowCQAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-14T13:30:35.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Station.cs",
+              "DocumentMoniker": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\Models\\Station.cs",
+              "RelativeDocumentMoniker": "IS-31_Andrii_Shevchuk_Coursework1\\Models\\Station.cs",
+              "ToolTip": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\Models\\Station.cs",
+              "RelativeToolTip": "IS-31_Andrii_Shevchuk_Coursework1\\Models\\Station.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-10T12:10:12.691Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StationViewModel.cs",
+              "DocumentMoniker": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\ViewModels\\StationViewModel.cs",
+              "RelativeDocumentMoniker": "IS-31_Andrii_Shevchuk_Coursework1\\ViewModels\\StationViewModel.cs",
+              "ToolTip": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\ViewModels\\StationViewModel.cs",
+              "RelativeToolTip": "IS-31_Andrii_Shevchuk_Coursework1\\ViewModels\\StationViewModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-18T13:08:28.92Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Itrain.cs",
+              "DocumentMoniker": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\interfaces\\Itrain.cs",
+              "RelativeDocumentMoniker": "IS-31_Andrii_Shevchuk_Coursework1\\interfaces\\Itrain.cs",
+              "ToolTip": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\interfaces\\Itrain.cs",
+              "RelativeToolTip": "IS-31_Andrii_Shevchuk_Coursework1\\interfaces\\Itrain.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-11T09:14:36.433Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Train.cs",
+              "DocumentMoniker": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\Models\\Train.cs",
+              "RelativeDocumentMoniker": "IS-31_Andrii_Shevchuk_Coursework1\\Models\\Train.cs",
+              "ToolTip": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\Models\\Train.cs",
+              "RelativeToolTip": "IS-31_Andrii_Shevchuk_Coursework1\\Models\\Train.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-10T12:07:17.074Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "IS-31_Andrii_Shevchuk_Coursework1\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "IS-31_Andrii_Shevchuk_Coursework1\\wwwroot\\css\\site.css",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2024-05-18T15:29:30.384Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "StationController.cs",
+              "DocumentMoniker": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\Controllers\\StationController.cs",
+              "RelativeDocumentMoniker": "IS-31_Andrii_Shevchuk_Coursework1\\Controllers\\StationController.cs",
+              "ToolTip": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\Controllers\\StationController.cs",
+              "RelativeToolTip": "IS-31_Andrii_Shevchuk_Coursework1\\Controllers\\StationController.cs",
+              "ViewState": "AQIAACoAAAAAAAAAAAAwwEIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-16T08:20:42.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "train.cshtml",
+              "DocumentMoniker": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\Views\\Train\\train.cshtml",
+              "RelativeDocumentMoniker": "IS-31_Andrii_Shevchuk_Coursework1\\Views\\Train\\train.cshtml",
+              "ToolTip": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\Views\\Train\\train.cshtml",
+              "RelativeToolTip": "IS-31_Andrii_Shevchuk_Coursework1\\Views\\Train\\train.cshtml",
+              "ViewState": "AQIAAB0AAAAAAAAAAAAAADMAAAAGAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-05-14T13:56:47.816Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "IS-31_Andrii_Shevchuk_Coursework1\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "IS-31_Andrii_Shevchuk_Coursework1\\Views\\Home\\Index.cshtml",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAABQAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-05-16T11:24:40.499Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TrainViewModel.cs",
+              "DocumentMoniker": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\ViewModels\\TrainViewModel.cs",
+              "RelativeDocumentMoniker": "IS-31_Andrii_Shevchuk_Coursework1\\ViewModels\\TrainViewModel.cs",
+              "ToolTip": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\ViewModels\\TrainViewModel.cs",
+              "RelativeToolTip": "IS-31_Andrii_Shevchuk_Coursework1\\ViewModels\\TrainViewModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAvAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-18T21:30:00.744Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "IS-31_Andrii_Shevchuk_Coursework1\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\Properties\\launchSettings.json",
+              "RelativeToolTip": "IS-31_Andrii_Shevchuk_Coursework1\\Properties\\launchSettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-05-14T12:36:13.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MockStation.cs",
+              "DocumentMoniker": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\Mocks\\MockStation.cs",
+              "RelativeDocumentMoniker": "IS-31_Andrii_Shevchuk_Coursework1\\Mocks\\MockStation.cs",
+              "ToolTip": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\Mocks\\MockStation.cs",
+              "RelativeToolTip": "IS-31_Andrii_Shevchuk_Coursework1\\Mocks\\MockStation.cs",
+              "ViewState": "AQIAACQAAAAAAAAAAAA1wDIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-11T10:41:28.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MockTrains.cs",
+              "DocumentMoniker": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\Mocks\\MockTrains.cs",
+              "RelativeDocumentMoniker": "IS-31_Andrii_Shevchuk_Coursework1\\Mocks\\MockTrains.cs",
+              "ToolTip": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\Mocks\\MockTrains.cs",
+              "RelativeToolTip": "IS-31_Andrii_Shevchuk_Coursework1\\Mocks\\MockTrains.cs",
+              "ViewState": "AQIAAEQAAAAAAAAAAAAowFoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-11T09:37:46.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IAllStation.cs",
+              "DocumentMoniker": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\interfaces\\IAllStation.cs",
+              "RelativeDocumentMoniker": "IS-31_Andrii_Shevchuk_Coursework1\\interfaces\\IAllStation.cs",
+              "ToolTip": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\interfaces\\IAllStation.cs",
+              "RelativeToolTip": "IS-31_Andrii_Shevchuk_Coursework1\\interfaces\\IAllStation.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-11T09:17:55.409Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "StationStop.cs",
+              "DocumentMoniker": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\Models\\StationStop.cs",
+              "RelativeDocumentMoniker": "IS-31_Andrii_Shevchuk_Coursework1\\Models\\StationStop.cs",
+              "ToolTip": "C:\\kpi\\2sem\\IS-31_Andrii_Shevchuk_Coursework1\\IS-31_Andrii_Shevchuk_Coursework1\\Models\\StationStop.cs",
+              "RelativeToolTip": "IS-31_Andrii_Shevchuk_Coursework1\\Models\\StationStop.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-10T12:03:47.477Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

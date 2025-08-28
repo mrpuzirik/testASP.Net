@@ -1,0 +1,102 @@
+C:\kpi\2sem\TA\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\bin\Debug\net8.0\appsettings.Development.json
+C:\kpi\2sem\TA\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\bin\Debug\net8.0\appsettings.json
+C:\kpi\2sem\TA\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\bin\Debug\net8.0\IS-31_Andrii_Shevchuk_Coursework1.staticwebassets.runtime.json
+C:\kpi\2sem\TA\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\bin\Debug\net8.0\IS-31_Andrii_Shevchuk_Coursework1.exe
+C:\kpi\2sem\TA\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\bin\Debug\net8.0\IS-31_Andrii_Shevchuk_Coursework1.deps.json
+C:\kpi\2sem\TA\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\bin\Debug\net8.0\IS-31_Andrii_Shevchuk_Coursework1.runtimeconfig.json
+C:\kpi\2sem\TA\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\bin\Debug\net8.0\IS-31_Andrii_Shevchuk_Coursework1.dll
+C:\kpi\2sem\TA\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\bin\Debug\net8.0\IS-31_Andrii_Shevchuk_Coursework1.pdb
+C:\kpi\2sem\TA\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\IS-31_Andrii_Shevchuk_Coursework1.GeneratedMSBuildEditorConfig.editorconfig
+C:\kpi\2sem\TA\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\IS-31_Andrii_Shevchuk_Coursework1.AssemblyInfoInputs.cache
+C:\kpi\2sem\TA\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\IS-31_Andrii_Shevchuk_Coursework1.AssemblyInfo.cs
+C:\kpi\2sem\TA\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\IS-31_Andrii_Shevchuk_Coursework1.csproj.CoreCompileInputs.cache
+C:\kpi\2sem\TA\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\IS-31_Andrii_Shevchuk_Coursework1.MvcApplicationPartsAssemblyInfo.cache
+C:\kpi\2sem\TA\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\IS-31_Andrii_Shevchuk_Coursework1.RazorAssemblyInfo.cache
+C:\kpi\2sem\TA\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\IS-31_Andrii_Shevchuk_Coursework1.RazorAssemblyInfo.cs
+C:\kpi\2sem\TA\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\staticwebassets.build.json
+C:\kpi\2sem\TA\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\staticwebassets.development.json
+C:\kpi\2sem\TA\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\staticwebassets\msbuild.IS-31_Andrii_Shevchuk_Coursework1.Microsoft.AspNetCore.StaticWebAssets.props
+C:\kpi\2sem\TA\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\staticwebassets\msbuild.build.IS-31_Andrii_Shevchuk_Coursework1.props
+C:\kpi\2sem\TA\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.IS-31_Andrii_Shevchuk_Coursework1.props
+C:\kpi\2sem\TA\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.IS-31_Andrii_Shevchuk_Coursework1.props
+C:\kpi\2sem\TA\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\staticwebassets.pack.json
+C:\kpi\2sem\TA\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\kpi\2sem\TA\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\scopedcss\bundle\IS-31_Andrii_Shevchuk_Coursework1.styles.css
+C:\kpi\2sem\TA\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\scopedcss\projectbundle\IS-31_Andrii_Shevchuk_Coursework1.bundle.scp.css
+C:\kpi\2sem\TA\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\IS-31_Andrii_Shevchuk_Coursework1.dll
+C:\kpi\2sem\TA\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\refint\IS-31_Andrii_Shevchuk_Coursework1.dll
+C:\kpi\2sem\TA\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\IS-31_Andrii_Shevchuk_Coursework1.pdb
+C:\kpi\2sem\TA\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\IS-31_Andrii_Shevchuk_Coursework1.genruntimeconfig.cache
+C:\kpi\2sem\TA\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\ref\IS-31_Andrii_Shevchuk_Coursework1.dll
+C:\kpi\2sem\TA\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\kpi\2sem\TA\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\kpi\2sem\TA\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\IS-31_Andrii_Shevchuk_Coursework1.csproj.AssemblyReference.cache
+C:\kpi\2sem\TA\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\IS-31_An.6515756D.Up2Date
+C:\kpi\2sem\Новая папка\IS-31_Andrii_Shevchuk_Coursework1\bin\Debug\net8.0\appsettings.Development.json
+C:\kpi\2sem\Новая папка\IS-31_Andrii_Shevchuk_Coursework1\bin\Debug\net8.0\appsettings.json
+C:\kpi\2sem\Новая папка\IS-31_Andrii_Shevchuk_Coursework1\bin\Debug\net8.0\IS-31_Andrii_Shevchuk_Coursework1.staticwebassets.runtime.json
+C:\kpi\2sem\Новая папка\IS-31_Andrii_Shevchuk_Coursework1\bin\Debug\net8.0\IS-31_Andrii_Shevchuk_Coursework1.exe
+C:\kpi\2sem\Новая папка\IS-31_Andrii_Shevchuk_Coursework1\bin\Debug\net8.0\IS-31_Andrii_Shevchuk_Coursework1.deps.json
+C:\kpi\2sem\Новая папка\IS-31_Andrii_Shevchuk_Coursework1\bin\Debug\net8.0\IS-31_Andrii_Shevchuk_Coursework1.runtimeconfig.json
+C:\kpi\2sem\Новая папка\IS-31_Andrii_Shevchuk_Coursework1\bin\Debug\net8.0\IS-31_Andrii_Shevchuk_Coursework1.dll
+C:\kpi\2sem\Новая папка\IS-31_Andrii_Shevchuk_Coursework1\bin\Debug\net8.0\IS-31_Andrii_Shevchuk_Coursework1.pdb
+C:\kpi\2sem\Новая папка\IS-31_Andrii_Shevchuk_Coursework1\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\kpi\2sem\Новая папка\IS-31_Andrii_Shevchuk_Coursework1\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\kpi\2sem\Новая папка\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\IS-31_Andrii_Shevchuk_Coursework1.csproj.AssemblyReference.cache
+C:\kpi\2sem\Новая папка\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\IS-31_Andrii_Shevchuk_Coursework1.GeneratedMSBuildEditorConfig.editorconfig
+C:\kpi\2sem\Новая папка\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\IS-31_Andrii_Shevchuk_Coursework1.AssemblyInfoInputs.cache
+C:\kpi\2sem\Новая папка\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\IS-31_Andrii_Shevchuk_Coursework1.AssemblyInfo.cs
+C:\kpi\2sem\Новая папка\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\IS-31_Andrii_Shevchuk_Coursework1.csproj.CoreCompileInputs.cache
+C:\kpi\2sem\Новая папка\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\IS-31_Andrii_Shevchuk_Coursework1.MvcApplicationPartsAssemblyInfo.cache
+C:\kpi\2sem\Новая папка\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\IS-31_Andrii_Shevchuk_Coursework1.RazorAssemblyInfo.cache
+C:\kpi\2sem\Новая папка\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\IS-31_Andrii_Shevchuk_Coursework1.RazorAssemblyInfo.cs
+C:\kpi\2sem\Новая папка\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\staticwebassets.build.json
+C:\kpi\2sem\Новая папка\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\staticwebassets.development.json
+C:\kpi\2sem\Новая папка\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\staticwebassets\msbuild.IS-31_Andrii_Shevchuk_Coursework1.Microsoft.AspNetCore.StaticWebAssets.props
+C:\kpi\2sem\Новая папка\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\staticwebassets\msbuild.build.IS-31_Andrii_Shevchuk_Coursework1.props
+C:\kpi\2sem\Новая папка\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.IS-31_Andrii_Shevchuk_Coursework1.props
+C:\kpi\2sem\Новая папка\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.IS-31_Andrii_Shevchuk_Coursework1.props
+C:\kpi\2sem\Новая папка\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\staticwebassets.pack.json
+C:\kpi\2sem\Новая папка\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\kpi\2sem\Новая папка\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\scopedcss\bundle\IS-31_Andrii_Shevchuk_Coursework1.styles.css
+C:\kpi\2sem\Новая папка\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\scopedcss\projectbundle\IS-31_Andrii_Shevchuk_Coursework1.bundle.scp.css
+C:\kpi\2sem\Новая папка\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\IS-31_An.6515756D.Up2Date
+C:\kpi\2sem\Новая папка\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\IS-31_Andrii_Shevchuk_Coursework1.dll
+C:\kpi\2sem\Новая папка\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\refint\IS-31_Andrii_Shevchuk_Coursework1.dll
+C:\kpi\2sem\Новая папка\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\IS-31_Andrii_Shevchuk_Coursework1.pdb
+C:\kpi\2sem\Новая папка\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\IS-31_Andrii_Shevchuk_Coursework1.genruntimeconfig.cache
+C:\kpi\2sem\Новая папка\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\ref\IS-31_Andrii_Shevchuk_Coursework1.dll
+C:\kpi\2sem\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\bin\Debug\net8.0\appsettings.Development.json
+C:\kpi\2sem\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\bin\Debug\net8.0\appsettings.json
+C:\kpi\2sem\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\bin\Debug\net8.0\IS-31_Andrii_Shevchuk_Coursework1.staticwebassets.runtime.json
+C:\kpi\2sem\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\bin\Debug\net8.0\IS-31_Andrii_Shevchuk_Coursework1.exe
+C:\kpi\2sem\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\bin\Debug\net8.0\IS-31_Andrii_Shevchuk_Coursework1.deps.json
+C:\kpi\2sem\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\bin\Debug\net8.0\IS-31_Andrii_Shevchuk_Coursework1.runtimeconfig.json
+C:\kpi\2sem\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\bin\Debug\net8.0\IS-31_Andrii_Shevchuk_Coursework1.dll
+C:\kpi\2sem\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\bin\Debug\net8.0\IS-31_Andrii_Shevchuk_Coursework1.pdb
+C:\kpi\2sem\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\kpi\2sem\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\kpi\2sem\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\IS-31_Andrii_Shevchuk_Coursework1.csproj.AssemblyReference.cache
+C:\kpi\2sem\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\IS-31_Andrii_Shevchuk_Coursework1.GeneratedMSBuildEditorConfig.editorconfig
+C:\kpi\2sem\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\IS-31_Andrii_Shevchuk_Coursework1.AssemblyInfoInputs.cache
+C:\kpi\2sem\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\IS-31_Andrii_Shevchuk_Coursework1.AssemblyInfo.cs
+C:\kpi\2sem\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\IS-31_Andrii_Shevchuk_Coursework1.csproj.CoreCompileInputs.cache
+C:\kpi\2sem\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\IS-31_Andrii_Shevchuk_Coursework1.MvcApplicationPartsAssemblyInfo.cache
+C:\kpi\2sem\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\IS-31_Andrii_Shevchuk_Coursework1.RazorAssemblyInfo.cache
+C:\kpi\2sem\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\IS-31_Andrii_Shevchuk_Coursework1.RazorAssemblyInfo.cs
+C:\kpi\2sem\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\staticwebassets.build.json
+C:\kpi\2sem\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\staticwebassets.development.json
+C:\kpi\2sem\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\staticwebassets\msbuild.IS-31_Andrii_Shevchuk_Coursework1.Microsoft.AspNetCore.StaticWebAssets.props
+C:\kpi\2sem\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\staticwebassets\msbuild.build.IS-31_Andrii_Shevchuk_Coursework1.props
+C:\kpi\2sem\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.IS-31_Andrii_Shevchuk_Coursework1.props
+C:\kpi\2sem\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.IS-31_Andrii_Shevchuk_Coursework1.props
+C:\kpi\2sem\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\staticwebassets.pack.json
+C:\kpi\2sem\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\kpi\2sem\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\scopedcss\bundle\IS-31_Andrii_Shevchuk_Coursework1.styles.css
+C:\kpi\2sem\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\scopedcss\projectbundle\IS-31_Andrii_Shevchuk_Coursework1.bundle.scp.css
+C:\kpi\2sem\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\IS-31_An.6515756D.Up2Date
+C:\kpi\2sem\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\IS-31_Andrii_Shevchuk_Coursework1.dll
+C:\kpi\2sem\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\refint\IS-31_Andrii_Shevchuk_Coursework1.dll
+C:\kpi\2sem\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\IS-31_Andrii_Shevchuk_Coursework1.pdb
+C:\kpi\2sem\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\IS-31_Andrii_Shevchuk_Coursework1.genruntimeconfig.cache
+C:\kpi\2sem\IS-31_Andrii_Shevchuk_Coursework1\IS-31_Andrii_Shevchuk_Coursework1\obj\Debug\net8.0\ref\IS-31_Andrii_Shevchuk_Coursework1.dll

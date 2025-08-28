@@ -1,0 +1,60 @@
+﻿@using IS_31_Andrii_Shevchuk_Coursework1.ViewModels
+@using IS_31_Andrii_Shevchuk_Coursework1.Models
+@model AdminViewModel
+
+@{
+    ViewData["Title"] = "Редагування інформації";
+}
+<h2>Редагування для станцій</h2>
+<form method="post" asp-action="DeleteStation">
+    <label for="station">Оберіть станцію, яку видалити</label>
+    <select name="SelectedStation" id="trains">
+        @{
+            foreach (var tr in Model.AllStations)
+            {
+                <option value="@tr.Name">@tr.Name</option>
+            }
+        }
+    </select>
+    <input type="submit" value="Видалити станцію">
+</form>
+
+<form method="post" asp-action="AddStation">
+    <label for="station">Введіть назву нової станції</label>
+    <input type="text" id="trainName" name="SelectedStation" class="form-control" required />
+    <input type="submit" value="Додати">
+</form>
+
+<h2>Редагування для потягів</h2>
+<form method="post" asp-action="DeleteTrain">
+    <label for="trains">Оберіть потяг, який видалити</label>
+    <select name="SelectedTrain" id="trains">
+        @{
+            foreach (var tr in Model.AllTrain)
+            {
+                <option value="@tr.Name">@tr.Name</option>
+            }
+        }
+    </select>
+    <input type="submit" value="Видалити потяг">
+</form>
+
+<form method="post" asp-action="AddTrain">
+    <label for="trains">Введіть назву нового потяга</label>
+    <input type="text" id="trainName" name="SelectedTrain" class="form-control" required />
+    <input type="submit" value="Додати">
+</form>
+
+<h2>Редагування зупинок для обраного потяга</h2>
+<form method="post" asp-action="EditStation">
+    <label for="trains">Оберіть потяг, для якого потрібно змінити щось із зупинками</label>
+    <select name="SelectedTrain" id="trains">
+        @{
+            foreach (var tr in Model.AllTrain)
+            {
+                <option value="@tr.Name">@tr.Name</option>
+            }
+        }
+    </select>
+    <input type="submit" value="Продовжити">
+</form>

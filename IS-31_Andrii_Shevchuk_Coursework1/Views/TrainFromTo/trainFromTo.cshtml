@@ -1,0 +1,77 @@
+﻿@using IS_31_Andrii_Shevchuk_Coursework1.ViewModels
+@using IS_31_Andrii_Shevchuk_Coursework1.Models
+@model TrainFromToViewModel
+
+@{
+    ViewData["Title"] = "Пошук потягів між заданими станціями";
+}
+
+<h1>Пошук потягів між заданими станціями</h1>
+<form method="post" asp-action="TrainForTrip">
+    <label for="trains">Оберіть початкову станцію:</label>
+    <select name="StartStation" id="station">
+        @{
+            foreach (var tr in Model.AllStation)
+            {
+                <option value="@tr.Name">@tr.Name</option>
+            }
+        }
+    </select>
+    <label for="trains">Оберіть кінцеву станцію:</label>
+    <select name="EndStation" id="station">
+        @{
+            foreach (var tr in Model.AllStation)
+            {
+                <option value="@tr.Name">@tr.Name</option>
+            }
+        }
+    </select>
+    <input type="submit" value="Показати потяги">
+</form>
+
+<div id="schedule">
+    @{
+        <h2>Потяги від станції @Model.StartStation до @Model.EndStation станції</h2>
+        var trainCount = Model.TrainFromTo?.ToList().Count ?? 0;
+        @if (trainCount == 0)
+        {
+            <p>Немає прямого рейсу між цими станціями</p>
+        }
+        @if (trainCount > 0)
+        {
+            <table>
+                <tr>
+                    <th>Train Name</th>
+                    <th>Start Station Name</th>
+                    <th>Departure Time from Start Station</th>
+                    <th>Finish Station Name</th>
+                    <th>Arrivale Time to Finish Station</th>
+                </tr>
+
+
+
+                @foreach (var train in Model.TrainFromTo)
+                {
+                    <tr>
+                        <td>@train.Name</td>
+                        @foreach(var station in train.Station)
+                        {
+                            @if(station.Name == Model.StartStation)
+                            {
+                                <td>@station.Name</td>
+                                <td>@station.DepartureTime</td>
+                            }
+                            @if (station.Name == Model.EndStation)
+                            {
+                                <td>@station.Name</td>
+                                <td>@station.ArrivaleTime</td>
+                            }
+                        }
+                        
+                    </tr>
+                }
+
+            </table>
+        }
+    }
+</div>
